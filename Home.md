@@ -35,3 +35,5 @@ The base app was created with:
 **? What format do you want your config file to be in? … **
 ❯ JSON
 
+**? Which package manager do you want to use? … **
+❯ npm
