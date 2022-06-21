@@ -2,5 +2,26 @@ Welcome to the base-react-app wiki!
 
 The base app was created with:
 
-
+**Standard app template with Typescript support**
 `npx create-react-app base-react-app --template typescript`
+
+**Add eslint**
+`npm install eslint --save-dev`
+
+**Configure eslint**
+`npm init @eslint/config`
+
+**How would you like to use ESLint? … **
+❯ To check syntax, find problems, and enforce code style
+
+**? What type of modules does your project use? … **
+❯ JavaScript modules (import/export)
+
+**? Which framework does your project use? … **
+❯ React
+
+**Does your project use TypeScript?** › Yes
+
+**? Where does your code run? …** 
+✔ Browser
+
